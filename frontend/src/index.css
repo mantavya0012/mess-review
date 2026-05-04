@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gradient-to-br from-blue-100 via-white to-blue-200 text-slate-800 dark:from-slate-900 dark:via-slate-950 dark:to-slate-800 dark:text-slate-100 min-h-screen;
+}
+
+.glass {
+  @apply backdrop-blur-lg bg-white/60 dark:bg-slate-900/60 border border-white/40 dark:border-slate-700 shadow-xl;
+}
